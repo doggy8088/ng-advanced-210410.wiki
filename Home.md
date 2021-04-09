@@ -1,3 +1,10 @@
+# 部署到 GitHub Pages 的方法
+
+```sh
+ng add angular-cli-ghpages
+ng deploy --base-href=/ng-advanced-210410/
+```
+
 # ng update
 
 ```sh
